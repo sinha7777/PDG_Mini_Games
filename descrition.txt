@@ -1,0 +1,13 @@
+How to play:
+Welcome to my game called "Mini Games". in this game to can choose between 3 different options,each will take you to a different game.
+In the first game called satellites you have to match all the satellites in the correct order as fast as possible,the stopwatch above will tell you how much time you are taking.
+In the second game called aliens you have to try and shoot the alien as many times in 60 second.Each time you hit him this ailen goes to a different spot
+In the third game you have to click the cookie as fast as possible.This game was inspired my the real life cookie clicker game.
+
+How i made it:
+
+I made this game using many concepts i have learnt in class,such as :
+i imported code libraries : pgzrun,random,time
+After this i set up the screen,added a title,and created the varibles and actors I needed.
+Once this was complete i started the draw function. In this in-built function I set up all the games background colors and the messages that would be displayed on the screen.
+After this i had to make this games work. For this I had used many concepts I had learned in class like if and elif conditions,pos,append and lists.
